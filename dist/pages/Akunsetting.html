@@ -1,0 +1,384 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link href="../assets/css/main.css" rel="stylesheet" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Red+Rose:wght@300..700&display=swap"
+            rel="stylesheet"
+        />
+        <title>Akun Setting</title>
+    </head>
+    <body>
+        <div class="container max-w-3xl">
+            <!-- App bar -->
+            <div
+                class="fixed top-0 z-10 flex w-full items-center gap-5 bg-white p-4 text-gray-900"
+            >
+                <a
+                    href="#"
+                    class="transition duration-300 hover:text-gray-400 focus:ring-2 focus:ring-green-400 focus:outline-none"
+                    onclick="history.back()"
+                >
+                    <span
+                        class="i-material-symbols-arrow-left-alt-rounded text-icon-sm block"
+                    ></span>
+                </a>
+                <p class="text-lg font-semibold">Pengaturan Akun</p>
+            </div>
+            <!-- ./App bar -->
+
+            <div class="flex min-h-dvh flex-col gap-4 bg-green-50 pb-[80px]">
+                <div class="mt-[92px] flex w-full flex-col gap-8 p-4">
+                    <!-- Informasi Personal -->
+                    <form
+                        action="#"
+                        method="post"
+                        class="flex flex-col gap-4 rounded-[20px] bg-white p-2.5 shadow-md"
+                    >
+                        <!-- Title -->
+                        <div
+                            class="mb-6 ps-4 text-xl font-semibold text-gray-900"
+                        >
+                            Informasi Personal
+                        </div>
+                        <!-- ./Title -->
+
+                        <!-- Input File -->
+                        <div class="mb-6 flex justify-center">
+                            <label for="file-upload" class="cursor-pointer">
+                                <div
+                                    class="flex size-[100px] items-center justify-center rounded-full bg-gray-300 hover:opacity-70"
+                                >
+                                    <span
+                                        class="i-material-symbols-upload-rounded text-icon-lg text-gray-900"
+                                    ></span>
+                                </div>
+                                <input
+                                    type="file"
+                                    id="file-upload"
+                                    class="hidden"
+                                />
+                            </label>
+                        </div>
+                        <!-- ./Input File -->
+
+                        <!-- Input -->
+                        <div class="flex flex-col gap-y-1.5">
+                            <label
+                                for="my-input-text"
+                                class="ps-4 text-sm font-medium text-gray-900 uppercase"
+                                >Nama</label
+                            >
+                            <div class="relative">
+                                <input
+                                    tye="text"
+                                    id="my-input-text"
+                                    class="peer w-full rounded-2xl border border-gray-400 bg-white p-3 ps-12 pe-12 text-sm text-gray-900 placeholder:text-gray-400 invalid:bg-red-200 invalid:text-red-900 invalid:caret-red-900 focus:ring-2 focus:ring-green-400 focus:outline-none focus:invalid:ring-red-900 disabled:border-gray-300 disabled:bg-gray-100"
+                                    placeholder="Masukan nama"
+                                />
+                                <div
+                                    class="text-icon-xs absolute inset-y-0 start-0 flex ps-3 pt-3 text-gray-400 peer-invalid:text-red-400 peer-invalid:peer-focus:text-red-900"
+                                >
+                                    <span
+                                        class="i-material-symbols-person-rounded"
+                                    ></span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- ./Input -->
+                        <!-- Input -->
+                        <div class="flex flex-col gap-y-1.5">
+                            <label
+                                for="my-input-text"
+                                class="ps-4 text-sm font-medium text-gray-900 uppercase"
+                                >Email</label
+                            >
+                            <div class="relative">
+                                <input
+                                    tye="text"
+                                    id="my-input-text"
+                                    class="peer w-full rounded-2xl border border-gray-400 bg-white p-3 ps-12 pe-12 text-sm text-gray-900 placeholder:text-gray-400 invalid:bg-red-200 invalid:text-red-900 invalid:caret-red-900 focus:ring-2 focus:ring-green-400 focus:outline-none focus:invalid:ring-red-900 disabled:border-gray-300 disabled:bg-gray-100"
+                                    placeholder="Masukan email"
+                                />
+                                <div
+                                    class="text-icon-xs absolute inset-y-0 start-0 flex ps-3 pt-3 text-gray-400 peer-invalid:text-red-400 peer-invalid:peer-focus:text-red-900"
+                                >
+                                    <span
+                                        class="i-material-symbols-mail-rounded"
+                                    ></span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- ./Input -->
+
+                        <!-- Button Outline Small -->
+                        <button
+                            type="button"
+                            class="hover:bg-brands-light-green text-brands-light-green border-brands-light-green mt-4 inline inline-flex items-center justify-center gap-2 rounded-2xl border-2 bg-transparent p-2 text-xs font-semibold uppercase transition duration-300 hover:text-white focus:ring-2 focus:ring-green-400 focus:outline-none disabled:cursor-not-allowed disabled:border-gray-200 disabled:bg-transparent disabled:text-gray-400"
+                        >
+                            <span
+                                class="i-material-symbols-save-rounded text-icon-xs"
+                            ></span>
+                            <span>SIMPAN PERUBAHAN</span>
+                        </button>
+                        <!-- ./Button Outline Small -->
+                    </form>
+                    <form
+                        action="#"
+                        method="post"
+                        class="flex flex-col gap-4 rounded-[20px] bg-white p-2.5 shadow-md"
+                    >
+                        <!-- Title -->
+                        <div
+                            class="mb-6 ps-4 text-xl font-semibold text-gray-900"
+                        >
+                            Keamanan PIN
+                        </div>
+                        <!-- ./Title -->
+
+                        <!-- Input -->
+                        <div class="flex flex-col gap-y-1.5">
+                            <label
+                                for="my-input-text"
+                                class="ps-4 text-sm font-medium text-gray-900 uppercase"
+                                >PIN Lama</label
+                            >
+                            <div class="relative">
+                                <input
+                                    tye="text"
+                                    id="my-input-text"
+                                    class="peer w-full rounded-2xl border border-gray-400 bg-white p-3 ps-12 pe-12 text-sm text-gray-900 placeholder:text-gray-400 invalid:bg-red-200 invalid:text-red-900 invalid:caret-red-900 focus:ring-2 focus:ring-green-400 focus:outline-none focus:invalid:ring-red-900 disabled:border-gray-300 disabled:bg-gray-100"
+                                    placeholder="Masukan 6 digit PIN lama"
+                                />
+                                <div
+                                    class="text-icon-xs absolute inset-y-0 start-0 flex ps-3 pt-3 text-gray-400 peer-invalid:text-red-400 peer-invalid:peer-focus:text-red-900"
+                                >
+                                    <span
+                                        class="i-material-symbols-shield-rounded"
+                                    ></span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- ./Input -->
+                        <!-- Input -->
+                        <div class="flex flex-col gap-y-1.5">
+                            <label
+                                for="my-input-text"
+                                class="ps-4 text-sm font-medium text-gray-900 uppercase"
+                                >PIN Baru</label
+                            >
+                            <div class="relative">
+                                <input
+                                    tye="text"
+                                    id="my-input-text"
+                                    class="peer w-full rounded-2xl border border-gray-400 bg-white p-3 ps-12 pe-12 text-sm text-gray-900 placeholder:text-gray-400 invalid:bg-red-200 invalid:text-red-900 invalid:caret-red-900 focus:ring-2 focus:ring-green-400 focus:outline-none focus:invalid:ring-red-900 disabled:border-gray-300 disabled:bg-gray-100"
+                                    placeholder="Buat 6 digit PIN baru"
+                                />
+                                <div
+                                    class="text-icon-xs absolute inset-y-0 start-0 flex ps-3 pt-3 text-gray-400 peer-invalid:text-red-400 peer-invalid:peer-focus:text-red-900"
+                                >
+                                    <span
+                                        class="i-material-symbols-shield-rounded"
+                                    ></span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- ./Input -->
+                        <!-- Input -->
+                        <div class="flex flex-col gap-y-1.5">
+                            <label
+                                for="my-input-text"
+                                class="ps-4 text-sm font-medium text-gray-900 uppercase"
+                                >Konfirmasi PIN</label
+                            >
+                            <div class="relative">
+                                <input
+                                    tye="text"
+                                    id="my-input-text"
+                                    class="peer w-full rounded-2xl border border-gray-400 bg-white p-3 ps-12 pe-12 text-sm text-gray-900 placeholder:text-gray-400 invalid:bg-red-200 invalid:text-red-900 invalid:caret-red-900 focus:ring-2 focus:ring-green-400 focus:outline-none focus:invalid:ring-red-900 disabled:border-gray-300 disabled:bg-gray-100"
+                                    placeholder="Konfirmasi 6 digit PIN baru"
+                                />
+                                <div
+                                    class="text-icon-xs absolute inset-y-0 start-0 flex ps-3 pt-3 text-gray-400 peer-invalid:text-red-400 peer-invalid:peer-focus:text-red-900"
+                                >
+                                    <span
+                                        class="i-material-symbols-shield-rounded"
+                                    ></span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- ./Input -->
+
+                        <!-- Button Outline Small -->
+                        <button
+                            type="button"
+                            class="hover:bg-brands-light-green text-brands-light-green border-brands-light-green mt-4 inline inline-flex items-center justify-center gap-2 rounded-2xl border-2 bg-transparent p-2 text-xs font-semibold uppercase transition duration-300 hover:text-white focus:ring-2 focus:ring-green-400 focus:outline-none disabled:cursor-not-allowed disabled:border-gray-200 disabled:bg-transparent disabled:text-gray-400"
+                        >
+                            <span
+                                class="i-material-symbols-save-rounded text-icon-xs"
+                            ></span>
+                            <span>SIMPAN PERUBAHAN</span>
+                        </button>
+                        <!-- ./Button Outline Small -->
+                    </form>
+                    <form
+                        action="#"
+                        method="post"
+                        class="flex flex-col gap-4 rounded-[20px] bg-white p-2.5 shadow-md"
+                    >
+                        <!-- Title -->
+                        <div
+                            class="mb-6 ps-4 text-xl font-semibold text-gray-900"
+                        >
+                            Penarikan Dana
+                        </div>
+                        <!-- ./Title -->
+
+                        <!-- Input -->
+                        <div class="flex flex-col gap-y-1.5">
+                            <label
+                                for="my-input-select"
+                                class="ps-4 text-sm font-medium text-gray-900 uppercase"
+                                >Pilih Bank</label
+                            >
+                            <div class="relative">
+                                <select
+                                    id="my-input-select"
+                                    type="email"
+                                    class="placeholder:text-gray400 peer w-full appearance-none rounded-2xl border border-gray-400 bg-white p-3 ps-12 pe-12 text-sm text-gray-900 invalid:bg-red-200 invalid:text-red-900 invalid:caret-red-900 focus:ring-2 focus:ring-green-400 focus:outline-none focus:invalid:ring-red-900 disabled:border-gray-300 disabled:bg-gray-100"
+                                >
+                                    <option value="" disabled selected>
+                                        Pilih bank tujuan penarikan...
+                                    </option>
+                                    <option value="option-2">Option 2</option>
+                                    <option value="option-3">Option 3</option>
+                                </select>
+                                <div
+                                    class="text-icon-sm absolute inset-y-0 start-0 flex items-center ps-3 text-gray-400 peer-invalid:text-red-400 peer-invalid:peer-focus:text-red-900"
+                                >
+                                    <span
+                                        class="i-material-symbols-account-balance"
+                                    ></span>
+                                </div>
+                                <div
+                                    class="text-icon-sm absolute inset-y-0 end-0 flex items-center pe-4 text-gray-400 peer-invalid:text-red-400 peer-invalid:peer-focus:text-red-900"
+                                >
+                                    <span
+                                        class="i-material-symbols-keyboard-arrow-down"
+                                    ></span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- ./Input -->
+                        <!-- Input -->
+                        <div class="flex flex-col gap-y-1.5">
+                            <label
+                                for="my-input-text"
+                                class="ps-4 text-sm font-medium text-gray-900 uppercase"
+                                >Nama Di Rekening</label
+                            >
+                            <div class="relative">
+                                <input
+                                    tye="text"
+                                    id="my-input-text"
+                                    class="peer w-full rounded-2xl border border-gray-400 bg-white p-3 ps-12 pe-12 text-sm text-gray-900 placeholder:text-gray-400 invalid:bg-red-200 invalid:text-red-900 invalid:caret-red-900 focus:ring-2 focus:ring-green-400 focus:outline-none focus:invalid:ring-red-900 disabled:border-gray-300 disabled:bg-gray-100"
+                                    placeholder="Masukan nama pemilik rekening..."
+                                />
+                                <div
+                                    class="text-icon-xs absolute inset-y-0 start-0 flex ps-3 pt-3 text-gray-400 peer-invalid:text-red-400 peer-invalid:peer-focus:text-red-900"
+                                >
+                                    <span
+                                        class="i-material-symbols-person-rounded"
+                                    ></span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- ./Input -->
+                        <!-- Input -->
+                        <div class="flex flex-col gap-y-1.5">
+                            <label
+                                for="my-input-text"
+                                class="ps-4 text-sm font-medium text-gray-900 uppercase"
+                                >No. Rekening</label
+                            >
+                            <div class="relative">
+                                <input
+                                    tye="text"
+                                    id="my-input-text"
+                                    class="peer w-full rounded-2xl border border-gray-400 bg-white p-3 ps-12 pe-12 text-sm text-gray-900 placeholder:text-gray-400 invalid:bg-red-200 invalid:text-red-900 invalid:caret-red-900 focus:ring-2 focus:ring-green-400 focus:outline-none focus:invalid:ring-red-900 disabled:border-gray-300 disabled:bg-gray-100"
+                                    placeholder="Masukan No. Rekening..."
+                                />
+                                <div
+                                    class="text-icon-xs absolute inset-y-0 start-0 flex ps-3 pt-3 text-gray-400 peer-invalid:text-red-400 peer-invalid:peer-focus:text-red-900"
+                                >
+                                    <span
+                                        class="i-material-symbols-account-balance-wallet"
+                                    ></span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- ./Input -->
+
+                        <!-- Button Outline Small -->
+                        <button
+                            type="button"
+                            class="hover:bg-brands-light-green text-brands-light-green border-brands-light-green mt-4 inline inline-flex items-center justify-center gap-2 rounded-2xl border-2 bg-transparent p-2 text-xs font-semibold uppercase transition duration-300 hover:text-white focus:ring-2 focus:ring-green-400 focus:outline-none disabled:cursor-not-allowed disabled:border-gray-200 disabled:bg-transparent disabled:text-gray-400"
+                        >
+                            <span
+                                class="i-material-symbols-save-rounded text-icon-xs"
+                            ></span>
+                            <span>SIMPAN PERUBAHAN</span>
+                        </button>
+                        <!-- ./Button Outline Small -->
+                    </form>
+                    <!-- ./Informasi Personal -->
+                </div>
+            </div>
+
+            <!-- Navbar -->
+            <div class="fixed bottom-0 flex w-full justify-evenly bg-white">
+                <a
+                    href="#"
+                    class="group bg-red flex w-full flex-col items-center p-3 text-gray-900 hover:bg-gray-50 focus:ring-2 focus:ring-green-400 focus:outline-none"
+                >
+                    <span
+                        class="i-material-symbols-home-outline-rounded text-icon-sm inline group-hover:hidden"
+                    ></span>
+                    <span
+                        class="i-material-symbols-home-rounded text-icon-sm hidden group-hover:inline"
+                    ></span>
+                    <span class="text-xs font-semibold">Beranda</span>
+                </a>
+                <a
+                    href="#"
+                    class="group bg-red flex w-full flex-col items-center p-3 text-gray-900 hover:bg-gray-50 focus:ring-2 focus:ring-green-400 focus:outline-none"
+                >
+                    <span
+                        class="i-material-symbols-receipt-outline-rounded text-icon-sm inline group-hover:hidden"
+                    ></span>
+                    <span
+                        class="i-material-symbols-receipt-rounded text-icon-sm hidden group-hover:inline"
+                    ></span>
+                    <span class="text-xs font-semibold">Riwayat</span>
+                </a>
+                <a
+                    href="#"
+                    class="group bg-red flex w-full flex-col items-center p-3 text-gray-900 hover:bg-gray-50 focus:ring-2 focus:ring-green-400 focus:outline-none"
+                >
+                    <span
+                        class="i-material-symbols-person-outline-rounded text-icon-sm inline group-hover:hidden"
+                    ></span>
+                    <span
+                        class="i-material-symbols-person-rounded text-icon-sm hidden group-hover:inline"
+                    ></span>
+                    <span class="text-xs font-semibold">Akun</span>
+                </a>
+            </div>
+            <!-- ./Navbar -->
+        </div>
+    </body>
+</html>
